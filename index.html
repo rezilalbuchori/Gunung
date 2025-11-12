@@ -1,0 +1,191 @@
+<!DOCTYPE html>
+<html>
+<head>
+	<meta charset="utf-8">
+	<meta name="viewport" content="width=device-width, initial-scale=1.0">
+	<title>Beautiful Mountain</title>
+	<link rel="stylesheet" href="/gunung/boostsrap.css" type="text/css">
+	<link rel="stylesheet" href="/gunung/style.css" type="text/css">
+	<link href="https://fonts.googleapis.com/css2?family=Inknut+Antiqua:wght@300;400;500;600;700;800;900&display=swap" rel="stylesheet">
+	<style>
+        .project-container {
+			background-color: white;
+			max-width: 1200px;
+			margin: 0 auto;
+			box-shadow: 0 0 30px rgba(0,0,0,0.1);
+		}
+		.full-width-image {
+			width: 100%;
+			height: 500px;
+			object-fit: cover;
+		}
+		.breadcrumb {
+			padding: 20px;
+			background-color: #f8f9fa;
+			font-family: 'IBM Plex Mono', monospace;
+			font-size: 14px;
+		}
+		.breadcrumb a {
+			color: black;
+			text-decoration: none;
+		}
+		.breadcrumb a:hover {
+			text-decoration: underline;
+		}
+		.project-title {
+			position: absolute;
+			top: 50%;
+			left: 50%;
+			font-size: 50pt;
+			transform: translate(-50%, -50%);
+			color: white;
+			text-align: center;
+			text-shadow: 2px 2px 4px rgba(0,0,0,0.5);
+		}
+		.image-container {
+			position: relative;
+		}
+		
+		/* Slider Styles */
+		.project-slider {
+			position: relative;
+			width: 100%;
+			overflow: hidden;
+		}
+		.slider-container {
+			display: flex;
+			transition: transform 0.5s ease;
+			width: 300%;
+		}
+		.slider-slide {
+			width: 33.33%;
+			flex-shrink: 0;
+		}
+		.slider-slide img {
+			width: 100%;
+			height: 500px;
+			object-fit: cover;
+		}
+		.slider-controls {
+			position: absolute;
+			bottom: 20px;
+			left: 50%;
+			transform: translateX(-50%);
+			display: flex;
+			gap: 10px;
+		}
+		.slider-dot {
+			width: 10px;
+			height: 10px;
+			background-color: rgba(255,255,255,0.5);
+			border-radius: 50%;
+			cursor: pointer;
+			transition: background-color 0.3s;
+		}
+		.slider-dot.active {
+			background-color: white;
+		}
+		
+		/* Slider Checkbox Hack */
+		.slider-toggle {
+			display: none;
+		}
+		#slide1:checked ~ .slider-container {
+			transform: translateX(0);
+		}
+		#slide2:checked ~ .slider-container {
+			transform: translateX(-33.33%);
+		}
+		#slide3:checked ~ .slider-container {
+			transform: translateX(-66.66%);
+		}
+	</style>
+</head>
+
+<body>
+	<nav>
+		<ul>
+			<li><a href="/portofolio/index.html#hubungi">contact</a></li>
+			<li>works</li>
+			<li>expertience</li>
+			<li class="empty"></li>
+			<li>behance</li>
+			<li><a href="https://www.instagram.com/0c_o1x?igsh=MTV4bDBiZnh0aWFyMw==" target="_blank">instagram</a></li>
+			<li>linkedin</li>
+		</ul>
+	</nav>
+
+	<div class="project-container">
+		<div class="image-container">
+			<img src="/gunung/Gunung Senja.jpg" class="full-width-image" alt="Cosmetics Branding Project">
+			<h1 class="project-title">Beautiful<br>Mountain</h1>
+		</div>
+		<div class="breadcrumb">
+			<a href="/portofolio/index.html">Home</a> / <a href="/gunung/index.html">Beautiful Mountain</a>
+	</div>
+		<section class="project" style="padding-top: 50px;">
+			<div class="container">
+				<div class="row">
+					<div class="col-sm">
+						<h2>Awal Pendakian</h2>
+						<p>Setiap perjalanan besar selalu dimulai dari satu langkah kecil. “Awal Pendakian” menjadi simbol dari langkah pertama saya dalam menemukan arah, tujuan, dan jati diri. Seperti seorang pendaki yang menatap puncak dengan tekad, saya memulai perjalanan ini dengan semangat untuk tumbuh, belajar, dan memahami arti dari setiap proses. Bagi saya, setiap tanjakan bukan sekadar rintangan, tapi kesempatan untuk mengenal diri lebih dalam dan melihat dunia dari sudut yang lebih tinggi.</p>
+					</div>
+				</div>
+			</div>
+		</section>
+
+		<section class="project blue">
+			<div class="container">
+				<div class="row">
+					<div class="col-sm">
+						<h2>Jejak Perjalanan</h2>
+						<p>Perjalanan ini bukan sekadar mendaki menuju puncak, tapi juga proses menemukan arti dari usaha dan keteguhan diri. Dalam setiap rintangan dan keheningan di ketinggian, saya belajar memahami batas, mengukur kekuatan, dan menghargai waktu. Tanjakan yang berat mengajarkan kesabaran, sedangkan langkah yang perlahan menumbuhkan keyakinan bahwa setiap proses punya maknanya sendiri. Dari sinilah saya mulai memahami bahwa keindahan sejati tidak selalu ada di puncak, tapi juga di perjalanan menuju ke sana.</p>
+					</div>
+				</div>
+			</div>
+		</section>
+
+		<section class="project">
+			<div class="container">
+				<div class="row">
+					<div class="col-sm">
+						<h2>Menemukan Irama langkah</h2>
+						<p>Setelah melewati berbagai tanjakan dan turunan, saya mulai memahami ritme yang paling sesuai untuk diri sendiri. Tidak lagi terburu-buru mengejar puncak, tapi belajar menikmati setiap langkah dengan kesadaran dan keseimbangan. Di titik ini, saya menemukan bahwa ketenangan dan fokus jauh lebih penting daripada kecepatan. Irama langkah bukan hanya tentang gerak fisik, tapi juga tentang cara menjaga semangat, pikiran, dan hati agar tetap sejalan. Dari sinilah saya belajar bahwa perjalanan menjadi lebih bermakna ketika dijalani dengan tempo yang selaras dengan diri sendiri.</p>
+					</div>
+				</div>
+			</div>
+		</section>
+
+		<section class="project blue">
+			<div class="container">
+				<div class="row">
+					<div class="col-sm">
+						<h2>Menuju Pncak</h2>
+						<p>Langkah demi langkah membawa saya semakin dekat pada tujuan. Udara mulai menipis, jalur semakin curam, tapi semangat untuk mencapai puncak justru semakin kuat. Di tahap ini, saya belajar arti keteguhan dan kepercayaan pada diri sendiri — bahwa setiap usaha, sekecil apa pun, punya peran dalam membawa saya sampai ke atas. Rasa lelah, dingin, dan keheningan menjadi teman setia di sepanjang jalan, tapi di balik itu semua ada kepuasan tersendiri melihat sejauh mana saya telah melangkah. Puncak bukan lagi sekadar titik akhir, melainkan simbol dari perjuangan dan pembuktian diri.</p>
+					</div>
+				</div>
+			</div>
+		</section>
+		<section class="project">
+			<div class="container">
+				<div class="row">
+					<div class="col-sm">
+						<h2>Pemandangan Puncak</h2>
+						<div class="project-slider">
+							<div class="slider-container">
+								<div class="slider-slide">
+								<img src="/gunung/Kemah Puncak.jpg" alt="Dashboard App">
+							</div>
+						</div>
+					</div>
+				</div>
+			</div>
+		</section>
+	</div>
+
+	<footer id="contact">
+		<h2>Semakin tinggi kamu mendaki <br>semakin luas cara pandangmu</h2>
+			<p>Made by Rezil Albuchori 2025</p>
+		</footer>
+	</body>
+	</html>
